@@ -1,0 +1,24 @@
+{
+  "name": "specteh-sochi",
+  "version": "1.0.0",
+  "description": "Сайт аренды спецтехники в Сочи",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "build": "echo 'Build process would go here'",
+    "test": "echo 'Tests would go here'"
+  },
+  "keywords": [
+    "аренда",
+    "спецтехника",
+    "сочи",
+    "камаз",
+    "экскаватор",
+    "газель"
+  ],
+  "author": "СпецТехСочи",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

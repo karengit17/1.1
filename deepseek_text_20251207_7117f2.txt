@@ -1,0 +1,27 @@
+specteh-sochi/
+│
+├── index.html                    # Главная страница сайта
+│
+├── README.md                     # Описание проекта (ОБЯЗАТЕЛЬНО)
+├── LICENSE                       # Лицензия
+├── .gitignore                    # Игнорируемые файлы
+│
+├── assets/                       # Папка с ресурсами
+│   ├── css/
+│   │   └── style.css            # Можно вынести CSS из HTML
+│   ├── js/
+│   │   └── main.js              # Можно вынести JS из HTML
+│   ├── images/                   # Локальные изображения
+│   │   ├── hero-bg.jpg
+│   │   ├── kamaz.jpg
+│   │   ├── excavator.jpg
+│   │   └── gazel.jpg
+│   └── icons/
+│       └── favicon.ico
+│
+├── pages/                        # Дополнительные страницы
+│   ├── services.html             # Подробнее об услугах
+│   ├── contacts.html             # Контакты с картой
+│   └── about.html                # О компании
+│
+└── robots.txt                    # Для поисковых систем

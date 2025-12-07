@@ -1,0 +1,35 @@
+# Папки операционных систем
+.DS_Store
+Thumbs.db
+
+# Папки редакторов кода
+.vscode/
+.idea/
+
+# Логи и кэш
+*.log
+*.tmp
+
+# Зависимости
+node_modules/
+bower_components/
+
+# Сборки
+dist/
+build/
+
+# Конфиденциальные данные
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Резервные копии
+*.bak
+*.backup
+
+# Временные файлы
+*.swp
+*.swo
+*~
